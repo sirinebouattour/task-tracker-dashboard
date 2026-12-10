@@ -155,7 +155,11 @@ filterButtons.forEach((button) => {
 });
 
 // Event listeners
-addBtn.addEventListener("click", addTask);
+deleteBtn.addEventListener("click", () => {
+    if (confirm("Are you sure you want to delete this task?")) {
+        removeTask(task);
+    }
+});
 clearBtn.addEventListener("click", clearCompleted);
 
 // Press Enter to add a task
